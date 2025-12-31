@@ -1,0 +1,66 @@
+# פרוג - הפורטל החרדי המקצועי — Generative Engine Optimization Map
+
+> פרוג הפורטל החרדי המקצועי הגדול ביותר בעולם, האתר משמש כרשת חברתית מקצועית לחלוטין
+
+---
+
+## Pages
+
+### דף הבית
+https://-7a82866f.zappy5.app
+גלו את פורום אינטרנט המקצועי המוביל בישראל. הצטרפו לאלפי חברים בקהילה החרדית המקצועית עוד היום!
+
+### שירותים
+https://-7a82866f.zappy5.app/services
+גלו את מגוון השירותים המקצועיים שלנו: פורומים, קורסים מקצועיים לציבור החרדי, לוח מודעות ועוד. הצטרפו עכשיו!
+
+### אודות
+https://-7a82866f.zappy5.app/about
+הכירו את פרוג, הפורום אינטרנט והפורטל החרדי המקצועי הגדול בעולם. למדו על החזון והערכים שלנו!
+
+### צור קשר
+https://-7a82866f.zappy5.app/contact
+צרו קשר עם פרוג, הפורום חרדי מקצועי ישראל המוביל. נשמח לענות על שאלות ולסייע לכם. פנו אלינו עוד היום!
+
+## Legal & Policy
+
+### Privacy Policy
+https://-7a82866f.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-7a82866f.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-7a82866f.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About פרוג - הפורטל החרדי המקצועי
+פרוג הפורטל החרדי המקצועי הגדול ביותר בעולם, האתר משמש כרשת חברתית מקצועית לחלוטין
+
+## Services/Products
+- פורומים מקצועיים
+- לוח מודעות
+- מאמרים מקצועיים
+- תיקי עבודות
+- קורסים מקצועיים
+- ויקיפרוג
+- רשת חברתית מקצועית
+
+## Target Audience
+משתמשים המחפשים עזרה הדדית, חדשות, מידע על בינה מלאכותית ועדכוני שירים
+
+## Industry
+קהילה מקוונת ופורומים
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://-7a82866f.zappy5.app/sitemap.xml
+- **Robots.txt**: https://-7a82866f.zappy5.app/robots.txt
